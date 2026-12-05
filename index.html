@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palazzetto Dieda | Camere nel centro di Bassano del Grappa</title>
+<meta name="description" content="Dormire accanto a Porta Dieda: quattro camere nel centro storico di Bassano del Grappa.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--vino:#561a2e;--ocra:#e0a43a;--cipria:#f4e9e8;--bianco:#fff;--notte:#251319}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.7 'Work Sans',system-ui,sans-serif;color:var(--notte);background:var(--bianco)}
+h1,h2,h3{font-family:'Bodoni Moda',Didot,serif;font-weight:500;line-height:1.12}
+h1{font-size:clamp(2.8rem,8vw,6.5rem);max-width:12ch}
+h2{font-size:clamp(2.1rem,4.5vw,3.4rem);color:var(--vino);margin-bottom:28px}
+h3{font-size:clamp(1.6rem,3vw,2.3rem);color:var(--vino)}
+p{max-width:60ch}
+a{color:inherit}
+img{display:block;max-width:100%;object-fit:cover;background:#8d7378}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--ocra);outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;color:#fff;background:var(--notte)}
+.bg{position:absolute;inset:0;width:100%;height:100%}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(37,19,25,.7),rgba(37,19,25,.2) 35%,rgba(37,19,25,.85))}
+.hero>.wrap{position:relative;z-index:1;width:100%}
+header{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:20px!important}
+header img{height:52px;width:auto;background:#fff;padding:5px 10px;object-fit:contain}
+nav{margin-left:auto;display:flex;gap:24px;flex-wrap:wrap}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.lang{color:inherit;font-weight:600;border:1px solid;padding:2px 10px}
+.intro{padding-bottom:56px!important}
+.intro p{font-size:1.2rem;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--ocra);color:var(--notte);font-weight:600;padding:14px 28px;text-decoration:none;border:2px solid var(--ocra)}
+.btn:hover{filter:brightness(1.07)}
+.btn.line{background:none;border-color:currentColor;color:inherit}
+section{padding:96px 0}
+.tabs{display:flex;overflow-x:auto;border-bottom:2px solid var(--cipria);margin-bottom:36px}
+.tabs button{flex:1;white-space:nowrap;padding:14px 18px;font-family:'Bodoni Moda',serif;font-size:1.25rem;border-bottom:4px solid transparent}
+.tabs button[aria-selected=true]{color:var(--vino);border-color:var(--ocra)}
+.panel{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:48px}
+[hidden]{display:none!important}
+.big{width:100%;aspect-ratio:4/3}
+.thumbs{display:flex;gap:8px;margin-top:8px;overflow-x:auto}
+.thumb{padding:0;flex:1;min-width:80px}.thumb img{width:100%;height:84px}
+.guests{color:#7b5a63;margin:8px 0 16px;font-weight:500}
+.panel ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin:24px 0;font-size:.95rem}
+.panel li{padding:7px 0;border-top:1px solid #e6d5d7}
+.reel{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--notte)}
+.reel img{height:clamp(240px,45vw,460px);width:auto;max-width:85vw;min-width:240px;scroll-snap-align:start}
+.vino{background:var(--vino);color:#fff}.vino h2{color:#fff}.vino h3{color:var(--ocra);font-size:1.6rem;margin-bottom:12px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.cipria{background:var(--cipria)}
+.way{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:24px 0;border-top:1px solid #d9bfc2}
+.way h3{font-size:1.5rem}
+.contact{display:grid;grid-template-columns:2fr 3fr;gap:56px}
+address{font-style:normal;margin-top:24px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:grid;gap:2px;font-size:.9rem;font-weight:600}
+input,select,textarea{width:100%;min-width:0;padding:10px 0;border:0;border-bottom:2px solid var(--vino);background:transparent}
+.full{grid-column:1/-1}.actions{display:flex;gap:12px;flex-wrap:wrap;color:var(--vino)}
+footer{background:var(--notte);color:#eadcdf;padding:48px 0;font-size:.9rem}
+.partners{display:flex;gap:16px;margin-bottom:24px}.partners img{width:110px;height:80px;object-fit:contain;background:#fff;padding:8px}
+@media(max-width:820px){.panel,.three,.contact{grid-template-columns:1fr}.panel{gap:28px}section{padding:64px 0}nav{order:3;width:100%;margin:0;gap:18px;font-size:.95rem}header .lang{margin-left:auto}.way{grid-template-columns:1fr;gap:6px}}
+@media(max-width:520px){form{grid-template-columns:1fr}.tabs button{flex:none;font-size:1.1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="hero"><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01513-scaled.jpg" alt="Palazzetto Dieda" class="bg" fetchpriority=high onerror="this.classList.add('ko')">
+<header class="wrap"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/Logo-Palazzetto-Dieda-e1625808959489.png" alt="Palazzetto Dieda">
+<nav><a href="#camere"><span data-en="Rooms">Camere</span></a><a href="#casa"><span data-en="The house">La casa</span></a><a href="#bassano">Bassano</a><a href="#contatti"><span data-en="Contact">Contatti</span></a></nav>
+<button class="lang" id="lang" aria-label="Switch language">EN</button></header>
+<div class="wrap intro"><h1><span data-en="Sleep beside Porta Dieda">Dormire accanto a Porta Dieda</span></h1>
+<p><span data-en="Four rooms in a townhouse in the old centre of Bassano del Grappa. Step out of the door and you are already in town.">Quattro camere in un palazzetto del centro storico di Bassano del Grappa. Uscite dal portone e siete già in città.</span></p>
+<a class="btn" href="#contatti"><span data-en="Ask for your dates">Richiedi le tue date</span></a></div>
+</div>
+<main>
+<section id="camere"><div class="wrap"><h2><span data-en="Choose your room">Scegliete la vostra camera</span></h2>
+<div class="tabs" role="tablist"><button role="tab" id="t-via-roma" aria-controls="p-via-roma" aria-selected="true">Via Roma</button><button role="tab" id="t-ponte-nuovo" aria-controls="p-ponte-nuovo" aria-selected="false">Ponte Nuovo</button><button role="tab" id="t-porta-dieda" aria-controls="p-porta-dieda" aria-selected="false">Porta Dieda</button><button role="tab" id="t-ponte-vecchio" aria-controls="p-ponte-vecchio" aria-selected="false">Ponte Vecchio</button></div><div class="panel" role="tabpanel" id="p-via-roma" aria-labelledby="t-via-roma" ><div><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC06062-scaled.jpg" alt="Camera Via Roma" class="big" loading=lazy onerror="this.classList.add('ko')"><div class="thumbs"><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC06062-scaled.jpg" aria-label="Foto 1"><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC06062-scaled.jpg" alt="Via Roma 1" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/camera-via-roma-scaled.jpg" aria-label="Foto 2"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/camera-via-roma-scaled.jpg" alt="Via Roma 2" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/living-via-roma-scaled.jpg" aria-label="Foto 3"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/living-via-roma-scaled.jpg" alt="Via Roma 3" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/09/Bagno-via-roma-scaled.jpg" aria-label="Foto 4"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/Bagno-via-roma-scaled.jpg" alt="Via Roma 4" class="" loading=lazy onerror="this.classList.add('ko')"></button></div></div><div><h3><span data-en="Room for the whole family">Spazio per tutta la famiglia</span></h3><p class="guests" data-en="Up to 4 guests">Fino a 4 ospiti</p><p data-en="Our largest room sleeps up to four. Downstairs you cook and eat at the round table; upstairs, on the loft, you sleep. The windows open onto a quiet street in the old town.">La nostra camera più grande accoglie fino a quattro persone. Sotto si cucina e si pranza al tavolo rotondo; sopra, sul soppalco, si dorme. Le finestre si aprono su una via tranquilla del centro storico.</p><ul><li data-en="Double bed">Letto matrimoniale</li><li data-en="Sofa bed">Divano letto</li><li data-en="Kitchen and cookware">Cucina e utensili</li><li data-en="Table for 4">Tavolo da 4</li><li data-en="Private bathroom">Bagno privato</li><li data-en="Wardrobe">Armadio</li><li data-en="TV">TV</li><li data-en="Air conditioning">Climatizzatore</li><li data-en="Free Wi-Fi">Wi-Fi gratuito</li></ul><button class="btn ask" data-name="Via Roma"><span data-en="Ask about ">Chiedi per </span>Via Roma</button></div></div><div class="panel" role="tabpanel" id="p-ponte-nuovo" aria-labelledby="t-ponte-nuovo" hidden><div><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01824-scaled.jpg" alt="Camera Ponte Nuovo" class="big" loading=lazy onerror="this.classList.add('ko')"><div class="thumbs"><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01824-scaled.jpg" aria-label="Foto 1"><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01824-scaled.jpg" alt="Ponte Nuovo 1" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/camera-ponte-nuovo-scaled.jpg" aria-label="Foto 2"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/camera-ponte-nuovo-scaled.jpg" alt="Ponte Nuovo 2" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7943.jpg" aria-label="Foto 3"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7943.jpg" alt="Ponte Nuovo 3" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7954.jpg" aria-label="Foto 4"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7954.jpg" alt="Ponte Nuovo 4" class="" loading=lazy onerror="this.classList.add('ko')"></button></div></div><div><h3><span data-en="Up a marble staircase, above the rooftops">Su una scala di marmo, sopra i tetti</span></h3><p class="guests" data-en="Up to 2 guests">Fino a 2 ospiti</p><p data-en="A room on two levels: kitchen and table by the entrance, the leather bed up on the loft. The bathroom is clad in marble and the view reaches over Bassano’s rooftops.">Una camera su due livelli: cucina e tavolo all’ingresso, il letto in pelle sul soppalco. Il bagno è rivestito in marmo e lo sguardo arriva sui tetti di Bassano.</p><ul><li data-en="Double bed">Letto matrimoniale</li><li data-en="Sofa bed">Divano letto</li><li data-en="Kitchen and cookware">Cucina e utensili</li><li data-en="Table for 4">Tavolo da 4</li><li data-en="Private bathroom">Bagno privato</li><li data-en="Wardrobe">Armadio</li><li data-en="Two TVs">Due TV</li><li data-en="Air conditioning">Climatizzatore</li><li data-en="Free Wi-Fi">Wi-Fi gratuito</li></ul><button class="btn ask" data-name="Ponte Nuovo"><span data-en="Ask about ">Chiedi per </span>Ponte Nuovo</button></div></div><div class="panel" role="tabpanel" id="p-porta-dieda" aria-labelledby="t-porta-dieda" hidden><div><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01513-scaled.jpg" alt="Camera Porta Dieda" class="big" loading=lazy onerror="this.classList.add('ko')"><div class="thumbs"><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01513-scaled.jpg" aria-label="Foto 1"><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01513-scaled.jpg" alt="Porta Dieda 1" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7935.jpg" aria-label="Foto 2"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7935.jpg" alt="Porta Dieda 2" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7931.jpg" aria-label="Foto 3"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/IMG_7931.jpg" alt="Porta Dieda 3" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/index3.jpg" aria-label="Foto 4"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/index3.jpg" alt="Porta Dieda 4" class="" loading=lazy onerror="this.classList.add('ko')"></button></div></div><div><h3><span data-en="Looking out on the old gate">Affacciati sulla porta antica</span></h3><p class="guests" data-en="Up to 2 guests">Fino a 2 ospiti</p><p data-en="Open the windows: to the left is Porta Dieda with its painting faded by time, opposite a historic villa. Inside, a marble desk, a pink velvet armchair and a large shower.">Aprite le finestre: a sinistra c’è Porta Dieda con il suo dipinto sbiadito dal tempo, davanti una villa storica. Dentro, una scrivania in marmo, una poltrona di velluto rosa e un’ampia doccia.</p><ul><li data-en="Double bed">Letto matrimoniale</li><li data-en="Private bathroom">Bagno privato</li><li data-en="Wardrobe">Armadio</li><li data-en="Desk">Scrivania</li><li data-en="TV">TV</li><li data-en="Fridge">Frigo</li><li data-en="Air conditioning">Climatizzatore</li><li data-en="Free Wi-Fi">Wi-Fi gratuito</li></ul><button class="btn ask" data-name="Porta Dieda"><span data-en="Ask about ">Chiedi per </span>Porta Dieda</button></div></div><div class="panel" role="tabpanel" id="p-ponte-vecchio" aria-labelledby="t-ponte-vecchio" hidden><div><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/DSC01601-scaled.jpg" alt="Camera Ponte Vecchio" class="big" loading=lazy onerror="this.classList.add('ko')"><div class="thumbs"><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/DSC01601-scaled.jpg" aria-label="Foto 1"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/DSC01601-scaled.jpg" alt="Ponte Vecchio 1" class="" loading=lazy onerror="this.classList.add('ko')"></button><button class="thumb" data-src="https://palazzettodieda.com/wp-content/uploads/2021/07/DSC01662-scaled.jpg" aria-label="Foto 2"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/DSC01662-scaled.jpg" alt="Ponte Vecchio 2" class="" loading=lazy onerror="this.classList.add('ko')"></button></div></div><div><h3><span data-en="Pale marble and blue velvet">Marmo chiaro e velluto azzurro</span></h3><p class="guests" data-en="Up to 2 guests">Fino a 2 ospiti</p><p data-en="An intimate room for two with a rooftop view. The leather headboard, marble bedside tables and blue armchair make it quietly elegant.">Una camera raccolta per due, con vista sui tetti. La testiera in pelle, i comodini in marmo e la poltrona azzurra la rendono elegante senza eccessi.</p><ul><li data-en="Double bed">Letto matrimoniale</li><li data-en="Private bathroom">Bagno privato</li><li data-en="Wardrobe">Armadio</li><li data-en="Desk">Scrivania</li><li data-en="TV">TV</li><li data-en="Fridge">Frigo</li><li data-en="Air conditioning">Climatizzatore</li><li data-en="Bedside socket">Presa accanto al letto</li><li data-en="Free Wi-Fi">Wi-Fi gratuito</li></ul><button class="btn ask" data-name="Ponte Vecchio"><span data-en="Ask about ">Chiedi per </span>Ponte Vecchio</button></div></div></div></section>
+<div class="reel" tabindex="0" aria-label="Foto"><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01747-scaled.jpg" alt="Palazzetto Dieda, foto 1" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/bassano-del-grappa-soggiorno.png" alt="Palazzetto Dieda, foto 2" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/viaggio-a-bassano.png" alt="Palazzetto Dieda, foto 3" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/albergo-bassano-del-grappa-1.png" alt="Palazzetto Dieda, foto 4" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/camera-bassano-del-grappa.png" alt="Palazzetto Dieda, foto 5" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/bed-in-in-bassano.png" alt="Palazzetto Dieda, foto 6" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/b-b-bassano-del-grappa.png" alt="Palazzetto Dieda, foto 7" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/camere-bassano-del-grappa-1.png" alt="Palazzetto Dieda, foto 8" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/albergo-bassano-del-grappa-11.png" alt="Palazzetto Dieda, foto 9" class="" loading=lazy onerror="this.classList.add('ko')"><img src="https://palazzettodieda.com/wp-content/uploads/2021/09/hotel-bassano-del-grappa-1.png" alt="Palazzetto Dieda, foto 10" class="" loading=lazy onerror="this.classList.add('ko')"></div>
+<section class="vino" id="casa"><div class="wrap"><h2><span data-en="A family house, carefully renewed">Una casa di famiglia, rinnovata con cura</span></h2>
+<p style="margin-bottom:48px"><span data-en="When restoring the house we chose wood, marble, metal and glass, to respect the history of the quarter without giving up today’s comforts.">Durante la ristrutturazione abbiamo scelto legno, marmo, metallo e vetro, per rispettare la storia del borgo senza rinunciare alle comodità di oggi.</span></p>
+<div class="three">
+<div><h3><span data-en="In your room">In camera</span></h3><p><span data-en="Private bathroom, air conditioning, heating, flat-screen TV and fast free Wi-Fi.">Bagno privato, aria condizionata, riscaldamento, TV a schermo piatto e Wi-Fi veloce e gratuito.</span></p></div>
+<div><h3><span data-en="Included">Compreso</span></h3><p><span data-en="Fresh sheets, pillowcases and towels. Cleaning is done on arrival and departure.">Lenzuola, federe e asciugamani puliti. Le pulizie si fanno all’arrivo e alla partenza.</span></p></div>
+<div><h3><span data-en="Just ask">Chiedeteci</span></h3><p><span data-en="We can tell you about possible deals with restaurants, bars and delis, and car hire through our partners.">Possiamo indicarvi eventuali convenzioni con ristoranti, bar e gastronomie, e il noleggio auto con i nostri partner.</span></p></div>
+</div></div></section>
+<section class="cipria" id="bassano"><div class="wrap"><h2><span data-en="Your days in Bassano">Le vostre giornate a Bassano</span></h2>
+<div class="way"><h3><span data-en="On foot">A piedi</span></h3><p><span data-en="The main square is a few steps away. Then the wooden Ponte degli Alpini over the Brenta, the riverside walk, the Civic Museum, Palazzo Sturm and the Poli Grappa Museum.">La piazza centrale è a pochi passi. Poi il Ponte degli Alpini, in legno sul Brenta, la passeggiata lungo il fiume, il Museo Civico, Palazzo Sturm e il Museo della grappa Poli.</span></p></div>
+<div class="way"><h3><span data-en="By train">In treno</span></h3><p><span data-en="The station is about a 10-minute walk. Venice is about an hour away; Padua, Vicenza and Verona are also within reach.">La stazione è a circa 10 minuti di cammino. Venezia è a circa un’ora; si raggiungono anche Padova, Vicenza e Verona.</span></p></div>
+<div class="way"><h3><span data-en="For golf">Per il golf</span></h3><p><span data-en="A small course about 3 km away and another in Castelfranco Veneto, about 25 km away.">Un piccolo campo a circa 3 km e un altro a Castelfranco Veneto, a circa 25 km.</span></p></div>
+<div class="way"><h3><span data-en="Getting here">In arrivo</span></h3><p><span data-en="About 45 minutes from Vicenza, 50 from Padua, an hour from Venice and Treviso Airport.">Circa 45 minuti da Vicenza, 50 da Padova, un’ora da Venezia e dall’aeroporto di Treviso.</span></p></div>
+</div></section>
+<section id="contatti"><div class="wrap contact"><div><h2><span data-en="When are you coming?">Quando venite?</span></h2>
+<p><span data-en="Send us your dates: we are available every day from 8:00 to 18:00.">Scriveteci le date: siamo disponibili ogni giorno dalle 8:00 alle 18:00.</span></p>
+<address><a href="tel:+393240234694">+39 324 023 4694</a><br><a href="mailto:palazzettodieda@gmail.com">palazzettodieda@gmail.com</a><br><a href="https://www.google.com/maps/search/?api=1&query=Via+Beata+Giovanna+8+Bassano+del+Grappa">Via Beata Giovanna 8, 36061 Bassano del Grappa</a><br><a href="https://www.instagram.com/palazzetto.dieda/">Instagram</a></address></div>
+<form id="form">
+<label><span data-en="Full name">Nome e cognome</span><input name="nome" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label><span data-en="Check-in">Arrivo</span><input name="arrivo" type="date" required></label>
+<label><span data-en="Check-out">Partenza</span><input name="partenza" type="date" required></label>
+<label><span data-en="Room">Camera</span><select name="camera" id="sel"><option value="" data-en="No preference">Nessuna preferenza</option><option>Via Roma</option><option>Ponte Nuovo</option><option>Porta Dieda</option><option>Ponte Vecchio</option></select></label>
+<label><span data-en="Guests">Ospiti</span><select name="ospiti"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<label class="full"><span data-en="Message">Messaggio</span><textarea name="msg" rows="3"></textarea></label>
+<div class="full actions"><button class="btn" value="mail"><span data-en="Prepare email">Prepara l’email</span></button><button class="btn line" value="wa"><span data-en="Write on WhatsApp">Scrivi su WhatsApp</span></button></div>
+<p class="full"><span data-en="A pre-filled message opens: check it and send it.">Si apre un messaggio già compilato: controllalo e invialo.</span></p>
+</form></div></section>
+</main>
+<footer><div class="wrap"><div class="partners"><a href="https://tecnomarmisrl.it/"><img src="https://palazzettodieda.com/wp-content/uploads/2022/03/LOGO-TM-274x300.png" alt="Tecnomarmi" class="" loading=lazy onerror="this.classList.add('ko')"></a><a href="http://www.golfcaamata.it/"><img src="https://palazzettodieda.com/wp-content/uploads/2022/03/LOGO_PNG_CAAMATA-768x576.png" alt="Golf Ca’ Amata" class="" loading=lazy onerror="this.classList.add('ko')"></a></div>
+<p>Palazzetto Dieda, Bassano del Grappa. CIR 024012-LOC-00091</p><p><a href="https://palazzettodieda.com/privacy-policy">Privacy policy</a></p></div></footer>
+<script>
+const $=s=>document.querySelectorAll(s),f=document.getElementById('form');
+let lang='it';
+$('[data-en]').forEach(e=>e.dataset.it=e.textContent);
+document.getElementById('lang').onclick=function(){lang=lang=='it'?'en':'it';$('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);document.documentElement.lang=lang;this.textContent=lang=='it'?'EN':'IT'};
+const tabs=$('[role=tab]');
+tabs.forEach(b=>b.onclick=()=>{tabs.forEach(x=>{x.setAttribute('aria-selected',x==b);document.getElementById(x.getAttribute('aria-controls')).hidden=x!=b})});
+$('.thumb').forEach(t=>t.onclick=()=>{const i=t.closest('.panel').querySelector('.big');i.classList.remove('ko');i.src=t.dataset.src});
+$('.ask').forEach(b=>b.onclick=()=>{document.getElementById('sel').value=b.dataset.name;document.getElementById('contatti').scrollIntoView()});
+const today=new Date().toLocaleDateString('sv');f.arrivo.min=f.partenza.min=today;
+f.arrivo.onchange=()=>{const d=new Date(f.arrivo.value);d.setDate(d.getDate()+1);if(!isNaN(d))f.partenza.min=d.toISOString().slice(0,10)};
+f.onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f)),en=lang=='en';
+const L=en?['Availability request','Name','Check-in','Check-out','Room','Guests','No preference']:['Richiesta disponibilità','Nome','Arrivo','Partenza','Camera','Ospiti','Nessuna preferenza'];
+const text=`${L[0]}\n${L[1]}: ${v.nome}\nEmail: ${v.email}\n${L[2]}: ${v.arrivo}\n${L[3]}: ${v.partenza}\n${L[4]}: ${v.camera||L[6]}\n${L[5]}: ${v.ospiti}\n\n${v.msg}`;
+if(e.submitter&&e.submitter.value=='wa')window.open('https://wa.me/393240234694?text='+encodeURIComponent(text),'_blank');
+else location.href='mailto:palazzettodieda@gmail.com?subject='+encodeURIComponent(L[0])+'&body='+encodeURIComponent(text)};
+</script>
+</body>
+</html>
