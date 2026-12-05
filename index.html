@@ -84,12 +84,15 @@ h1{max-width:15ch;text-shadow:0 2px 16px rgba(0,0,0,.65)}
 @media(max-width:820px){.bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--bianco);border-top:1px solid #d9bfc2;padding-bottom:env(safe-area-inset-bottom)}
 .bar a{text-align:center;padding:16px 4px;text-decoration:none;font-weight:600;color:var(--vino)}.bar .main{background:var(--ocra);color:var(--notte)}
 body{padding-bottom:calc(60px + env(safe-area-inset-bottom));background:var(--notte)}main{background:var(--bianco)}.hero{min-height:calc(100svh - 60px)}}
+.score{margin-bottom:28px}.score strong{font-size:1.8rem;color:var(--vino);margin-right:8px}
+.info{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}.info div{padding:16px 0;border-top:1px solid #d9bfc2}.info dt{display:block;font-weight:600;color:var(--vino)}.info dd{display:block}
+@media(max-width:820px){.info{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="hero"><img src="https://palazzettodieda.com/wp-content/uploads/2022/07/DSC01513-scaled.jpg" alt="Palazzetto Dieda" class="bg" fetchpriority=high onerror="this.classList.add('ko')">
 <header class="wrap"><img src="https://palazzettodieda.com/wp-content/uploads/2021/07/Logo-Palazzetto-Dieda-e1625808959489.png" alt="Palazzetto Dieda">
-<nav><a href="#camere"><span data-en="Rooms">Camere</span></a><a href="#casa"><span data-en="The house">La casa</span></a><a href="#contatti"><span data-en="Contact">Contatti</span></a></nav>
+<nav><a href="#camere"><span data-en="Rooms">Camere</span></a><a href="#casa"><span data-en="The house">La casa</span></a><a href="#info"><span data-en="Info">Info</span></a><a href="#contatti"><span data-en="Contact">Contatti</span></a></nav>
 <button class="lang" id="lang" aria-label="Switch language">EN</button></header>
 <div class="wrap intro"><h1>Palazzetto Dieda</h1>
 <p class="claim" data-en="Relax and comfort in Bassano del Grappa">Relax e comfort a Bassano del Grappa</p>
@@ -107,6 +110,7 @@ body{padding-bottom:calc(60px + env(safe-area-inset-bottom));background:var(--no
 <div><h3><span data-en="Included">Compreso</span></h3><p><span data-en="Fresh sheets, pillowcases and towels. Cleaning is done on arrival and departure.">Lenzuola, federe e asciugamani puliti. Le pulizie si fanno all’arrivo e alla partenza.</span></p></div>
 <div><h3><span data-en="Just ask">Chiedeteci</span></h3><p><span data-en="We can tell you about possible deals with restaurants, bars and delis, and car hire through our partners.">Possiamo indicarvi eventuali convenzioni con ristoranti, bar e gastronomie, e il noleggio auto con i nostri partner.</span></p></div>
 </div></div></section>
+<section class="cipria" id="info"><div class="wrap"><h2><span data-en="Good to know">Informazioni utili</span></h2><p class="score"><strong><span data-en="8.8 out of 10">8,8 su 10</span></strong> <span data-en="from 81 reviews (source: bedandbreakfast.eu)">da 81 recensioni (fonte: bedandbreakfast.eu)</span></p><dl class="info"><div><dt data-en="Check-in">Arrivo</dt><dd data-en="From 14:00 to 18:00">Dalle 14:00 alle 18:00</dd></div><div><dt data-en="Check-out">Partenza</dt><dd data-en="From 7:00 to 10:00">Dalle 7:00 alle 10:00</dd></div><div><dt data-en="Breakfast">Colazione</dt><dd data-en="Not included">Non inclusa</dd></div><div><dt data-en="Parking">Parcheggio</dt><dd data-en="Not available at the property">Non disponibile in struttura</dd></div><div><dt data-en="Pets">Animali</dt><dd data-en="Not allowed">Non ammessi</dd></div><div><dt data-en="Children">Bambini</dt><dd data-en="Welcome at any age. Ask us about extra beds.">Benvenuti a tutte le età. Per letti aggiuntivi, chiedeteci.</dd></div><div><dt data-en="Smoking">Fumo</dt><dd data-en="Non-smoking rooms">Camere non fumatori</dd></div></dl></div></section>
 <section id="contatti"><div class="wrap contact"><div><h2><span data-en="When are you coming?">Quando venite?</span></h2>
 <p><span data-en="Send us your dates: we are available every day from 8:00 to 18:00.">Scriveteci le date: siamo disponibili ogni giorno dalle 8:00 alle 18:00.</span></p>
 <address><a href="tel:+393240234694">+39 324 023 4694</a><br><a href="mailto:palazzettodieda@gmail.com">palazzettodieda@gmail.com</a><br><a href="https://www.google.com/maps/search/?api=1&query=Via+Beata+Giovanna+8+Bassano+del+Grappa">Via Beata Giovanna 8, 36061 Bassano del Grappa</a><br><a href="https://www.instagram.com/palazzetto.dieda/">Instagram</a></address></div>
